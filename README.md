@@ -4,6 +4,7 @@
 
 ```sh
 sh sync.sh
+sh pull-nvim.sh
 ```
 
 ## editor
